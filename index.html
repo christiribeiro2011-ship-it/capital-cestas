@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital Cestas no seu celular</title>
+<meta name="claude:search" content="Página de apresentação que vende ao dono da Capital Cestas o app feito para o negócio dele de cestas básicas: o antes e depois do dia a dia, as telas do celular mostrando vendas, parcelas, cobrança pelo WhatsApp, estoque e relatórios, e o próximo passo para começar a usar. Azul-marinho e amarelo da marca.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm and direct: talking to Weliton, a seller, about his own day
+   IDEA "o caderno sai do bolso": the notebook and the memory work become one phone screen
+   PICTURE the real app screens, big, in phone frames on brand yellow and navy fields
+   COLOUR navy #16246B grounds, yellow #FFC72C fields and highlights, red #E63329 only for the "antes" pain
+   TYPE Figtree 900 headlines, Figtree text
+   LAYOUT hero split (promise left, phone right); antes/depois pair; feature rows alternate phone side; next-step band */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#0c1230);--ink:light-dark(#141a33,#eef0f8);--soft:light-dark(#4a5068,#b6bbd2);--navy:#16246B;--yel:#FFC72C;--red:light-dark(#c8231a,#ff7a70);--panel:light-dark(#f1f3f8,#141c45);--line:light-dark(#dde1ea,#26306a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.wrap{max-width:1160px;margin:0 auto}
+h1,h2{font-weight:900;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,72px);line-height:1}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.05;margin-bottom:16px}
+h3{font-size:22px;line-height:1.2;margin:0 0 6px}
+p{margin:0 0 14px}
+.tel{border:8px solid #0b0f22;border-radius:30px;overflow:hidden;background:#0b0f22;aspect-ratio:480/1078;box-shadow:0 24px 60px #0b0f2240}
+.tel img{width:100%;height:100%;object-fit:cover}
+.mark{background:linear-gradient(transparent 58%,var(--yel) 58%);padding:0 4px}
+
+.hero{background:var(--navy);color:#fff;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:40px;padding-bottom:0}
+.hero .copy{padding-bottom:clamp(48px,7vw,104px)}
+.marca{display:flex;align-items:center;gap:12px;font-weight:800;margin-bottom:28px}
+.marca img{width:44px;height:44px;border-radius:10px}
+.hero h1 em{font-style:normal;color:var(--yel)}
+.hero p.sub{font-size:21px;color:#d6dbf2;max-width:30em;margin-top:22px}
+.hero .tel{max-width:330px;margin:0 auto;transform:translateY(40px) rotate(3deg);border-bottom-left-radius:0;border-bottom-right-radius:0}
+.hero .fundo{background:var(--yel);align-self:stretch;display:flex;align-items:flex-end;justify-content:center;padding:48px 24px 0;border-radius:28px 28px 0 0;overflow:hidden}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.selos span{background:#ffffff1a;border:1px solid #ffffff33;border-radius:999px;padding:6px 14px;font-weight:600;font-size:16px}
+
+.ad{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
+.ad>div{border-radius:20px;padding:28px}
+.antes{background:light-dark(#fdeeed,#3a1715)}
+.depois{background:light-dark(#fff4d4,#3a3012)}
+.ad h3{font-size:15px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px}
+.antes h3{color:var(--red)}
+.depois h3{color:light-dark(#7a5600,#ffd65c)}
+.ad ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.ad li{padding-left:30px;position:relative}
+.antes li::before{content:"✕";position:absolute;left:0;color:var(--red);font-weight:900}
+.depois li::before{content:"✓";position:absolute;left:0;color:light-dark(#1d7a3a,#7fe0a0);font-weight:900}
+
+.rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(32px,6vw,96px);align-items:center;padding:clamp(40px,5vw,72px) 0;border-top:1px solid var(--line)}
+.rec:first-of-type{border-top:0}
+.rec.inv{grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+.rec.inv .tel{order:-1}
+.rec .kicker{font-weight:800;color:light-dark(#16246B,#ffc72c);font-size:16px;margin-bottom:8px}
+.rec p{color:var(--soft);font-size:19px;max-width:32em}
+.rec .tel{max-width:280px;width:100%;justify-self:center}
+
+.fala{background:var(--yel);color:#16246B}
+.fala blockquote{margin:0 auto;max-width:900px;font-size:clamp(26px,3.4vw,40px);font-weight:800;line-height:1.2;letter-spacing:-.015em;text-wrap:balance}
+.fala cite{display:block;font-style:normal;font-weight:600;font-size:17px;margin-top:18px}
+
+.garantias{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.garantias div{background:var(--panel);border-radius:18px;padding:24px}
+.garantias p{color:var(--soft);margin:0}
+
+.proximo{background:var(--navy);color:#fff}
+.proximo h2{color:#fff}
+.proximo .passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:30px 0}
+.proximo .passos div{background:#ffffff12;border:1px solid #ffffff26;border-radius:18px;padding:24px}
+.proximo .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--yel);color:#16246B;font-weight:900;margin-bottom:12px}
+.proximo p{color:#d6dbf2}
+.proximo .fim{font-size:22px;font-weight:800;color:#fff}
+footer{padding:24px max(5vw,18px);font-size:15px;color:var(--soft);text-align:center}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:0}
+  .hero .fundo{margin:0 -18px}
+  .ad,.garantias,.proximo .passos{grid-template-columns:1fr}
+  .rec,.rec.inv{grid-template-columns:1fr}
+  .rec.inv .tel{order:0}
+  .rec .tel{max-width:240px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .hero .tel{animation:sobe .8s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes sobe{from{transform:translateY(120px) rotate(3deg);opacity:0}}
+}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+  <div class="copy wrap" style="margin:0">
+    <div class="marca"><img src="img/simbolo.png" alt="" width="44" height="44"> Capital Cestas</div>
+    <h1>O seu negócio <em>inteiro no bolso.</em></h1>
+    <p class="sub">Um app feito sob medida para a Capital Cestas: quem comprou, quem pagou, quem está devendo e quantas cestas sobraram. Tudo no celular, sem caderno, sem planilha e sem depender da memória.</p>
+    <div class="selos"><span>Funciona sem internet</span><span>Cobra pelo WhatsApp</span><span>Avisa dos vencimentos</span></div>
+  </div>
+  <div class="fundo"><div class="tel"><img src="img/dashboard.webp" alt="Tela inicial do app com faturamento do mês, valores recebidos, a receber, em atraso e estoque de cestas" width="480" height="1078"></div></div>
+</header>
+
+<main>
+<section class="band"><div class="wrap">
+  <h2>O que muda no seu dia</h2>
+  <p style="color:var(--soft);max-width:36em">Quem vende fiado sabe: o trabalho não termina na entrega. Começa a conta de quem pagou, quem prometeu, quando cobrar. O app tira esse peso da sua cabeça.</p>
+  <div class="ad">
+    <div class="antes">
+      <h3>Hoje</h3>
+      <ul>
+        <li>Anotar vendas e parcelas no caderno ou de cabeça.</li>
+        <li>Descobrir quem está atrasado só quando lembra.</li>
+        <li>Digitar mensagem de cobrança uma por uma.</li>
+        <li>Contar cestas no olho para saber se dá para vender.</li>
+        <li>Não saber direito se o mês deu lucro.</li>
+      </ul>
+    </div>
+    <div class="depois">
+      <h3>Com o app</h3>
+      <ul>
+        <li>Venda registrada em menos de um minuto, com as parcelas calculadas.</li>
+        <li>O celular avisa todo dia às 9h quem vence e quem atrasou.</li>
+        <li>Cobrança pronta no WhatsApp, com valor, data e sua chave Pix.</li>
+        <li>Estoque baixa sozinho a cada venda.</li>
+        <li>O resultado do mês numa tela: entrou, saiu, sobrou.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+
+  <div class="rec">
+    <div>
+      <div class="kicker">Vender</div>
+      <h2>Vendeu? Registra na hora.</h2>
+      <p>Escolhe o cliente, a quantidade e como ele vai pagar: à vista, 30/60 dias, entrada mais saldo ou cartão. O app já mostra quando cada parcela vai cair. Se o cliente pagou no Pix na hora, a venda já nasce paga.</p>
+    </div>
+    <div class="tel"><img src="img/venda-avista-pix.webp" alt="Tela de nova venda à vista marcada como paga no Pix" width="480" height="1078" loading="lazy"></div>
+  </div>
+
+  <div class="rec inv">
+    <div class="tel"><img src="img/financeiro-aba-atrasadas.webp" alt="Lista de parcelas atrasadas com dias de atraso e botão de cobrar" width="480" height="1078" loading="lazy"></div>
+    <div>
+      <div class="kicker">Cobrar</div>
+      <h2>Ninguém mais <span class="mark">esquece de pagar</span>.</h2>
+      <p>Toda manhã o celular avisa quem vence hoje e quem atrasou. Um toque em Cobrar e o WhatsApp abre com a mensagem pronta e educada, com o valor e a chave Pix. Cliente com várias parcelas atrasadas recebe tudo numa mensagem só.</p>
+    </div>
+  </div>
+
+  <div class="rec">
+    <div>
+      <div class="kicker">Receber</div>
+      <h2>Recebeu? Dois toques.</h2>
+      <p>Marca a forma de pagamento e pronto. Se quiser, o app manda o recibo pelo WhatsApp na hora, que passa confiança para o cliente. Tocou errado? Tem o botão Desfazer.</p>
+    </div>
+    <div class="tel"><img src="img/pagamento-registrado.webp" alt="Confirmação de pagamento registrado com opções Desfazer e Enviar recibo" width="480" height="1078" loading="lazy"></div>
+  </div>
+
+  <div class="rec inv">
+    <div class="tel"><img src="img/cliente-ficha.webp" alt="Ficha do cliente com histórico de compras e botões de venda e WhatsApp" width="480" height="1078" loading="lazy"></div>
+    <div>
+      <div class="kicker">Clientes</div>
+      <h2>A ficha de cada cliente, na mão.</h2>
+      <p>Telefone, endereço, tudo o que comprou e o que ainda deve. Na hora de oferecer uma cesta nova, você já sabe se aquele cliente paga em dia.</p>
+    </div>
+  </div>
+
+  <div class="rec">
+    <div>
+      <div class="kicker">Estoque e compras</div>
+      <h2>Sabe quantas cestas tem antes de prometer.</h2>
+      <p>Cada venda tira do estoque sozinha. As compras no atacado entram como despesa do mês, com fornecedor e valor de cada item. Acabou a surpresa de vender o que não tem.</p>
+    </div>
+    <div class="tel"><img src="img/estoque.webp" alt="Tela de estoque com saldo de cestas e movimentos de entrada e saída" width="480" height="1078" loading="lazy"></div>
+  </div>
+
+  <div class="rec inv">
+    <div class="tel"><img src="img/relatorios.webp" alt="Relatório do mês com faturamento, recebido, compras e resultado de caixa" width="480" height="1078" loading="lazy"></div>
+    <div>
+      <div class="kicker">Resultado</div>
+      <h2>Quanto o mês deu, de verdade.</h2>
+      <p>Faturamento, quanto entrou no caixa, quanto foi gasto em compras e o que sobrou. Os últimos seis meses lado a lado, para ver se o negócio está crescendo e decidir com números, não no chute.</p>
+    </div>
+  </div>
+
+</div></section>
+
+<section class="fala band"><div class="wrap">
+  <blockquote>O tempo que hoje vai em anotar, lembrar e cobrar volta para o que dá dinheiro: vender mais cestas.</blockquote>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Feito para não dar dor de cabeça</h2>
+  <div class="garantias">
+    <div><h3>Sem internet</h3><p>Funciona no meio da rua, sem sinal. Os dados ficam no seu celular.</p></div>
+    <div><h3>Seguro contra perda</h3><p>Backup em um toque para o Google Drive. O app lembra quando faz uma semana sem cópia.</p></div>
+    <div><h3>Difícil de errar</h3><p>Pede confirmação antes de apagar, avisa se sair de uma tela preenchida e deixa desfazer pagamento.</p></div>
+  </div>
+</div></section>
+
+<section class="proximo band"><div class="wrap">
+  <h2>Como começamos</h2>
+  <div class="passos">
+    <div><div class="n">1</div><h3>Instalar</h3><p>Mandamos o app pelo WhatsApp. São poucos minutos para instalar no seu celular.</p></div>
+    <div><div class="n">2</div><h3>Usar uma semana</h3><p>Cadastre os clientes e registre as vendas da semana. Um guia ilustrado mostra cada tela.</p></div>
+    <div><div class="n">3</div><h3>Ajustar ao seu jeito</h3><p>Você conta o que sentiu falta e a gente ajusta o app ao jeito que a Capital Cestas trabalha.</p></div>
+  </div>
+  <p class="fim">Vamos instalar esta semana?</p>
+</div></section>
+</main>
+
+<footer>As telas usam clientes e valores de exemplo.</footer>
+</body>
+</html>
