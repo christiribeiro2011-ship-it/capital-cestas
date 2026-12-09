@@ -73,10 +73,12 @@ p{margin:0 0 14px}
 .proximo{background:var(--navy);color:#fff}
 .proximo h2{color:#fff}
 .proximo .passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:30px 0}
-.proximo .passos div{background:#ffffff12;border:1px solid #ffffff26;border-radius:18px;padding:24px}
+.proximo .passos>div{background:#ffffff12;border:1px solid #ffffff26;border-radius:18px;padding:24px}
 .proximo .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--yel);color:#16246B;font-weight:900;margin-bottom:12px}
 .proximo p{color:#d6dbf2}
 .proximo .fim{font-size:22px;font-weight:800;color:#fff}
+.proximo a{color:var(--yel)}
+.proximo a.botao{display:inline-block;margin-top:6px;background:var(--yel);color:#16246B;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:12px}
 footer{padding:24px max(5vw,18px);font-size:15px;color:var(--soft);text-align:center}
 
 @media(max-width:860px){
@@ -208,10 +210,11 @@ footer{padding:24px max(5vw,18px);font-size:15px;color:var(--soft);text-align:ce
   <h2>Como começamos</h2>
   <div class="passos">
     <div><div class="n">1</div><h3>Instalar</h3><p>Mandamos o app pelo WhatsApp. São poucos minutos para instalar no seu celular.</p></div>
-    <div><div class="n">2</div><h3>Usar uma semana</h3><p>Cadastre os clientes e registre as vendas da semana. Um guia ilustrado mostra cada tela.</p></div>
+    <div><div class="n">2</div><h3>Usar uma semana</h3><p>Cadastre os clientes e registre as vendas da semana. Um <a href="https://christiribeiro2011-ship-it.github.io/capital-cestas/guia/">guia ilustrado</a> mostra cada tela.</p></div>
     <div><div class="n">3</div><h3>Ajustar ao seu jeito</h3><p>Você conta o que sentiu falta e a gente ajusta o app ao jeito que a Capital Cestas trabalha.</p></div>
   </div>
   <p class="fim">Vamos instalar esta semana?</p>
+  <a class="botao" href="https://christiribeiro2011-ship-it.github.io/capital-cestas/guia/">Ver o guia do app</a>
 </div></section>
 </main>
 
