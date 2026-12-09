@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia Capital Cestas</title>
+<meta name="claude:search" content="Guia ilustrado de uso do app Capital Cestas, para quem vende cestas básicas. Mostra, com telas do celular, como instalar, cadastrar clientes, registrar vendas, receber, cobrar pelo WhatsApp, controlar estoque e fazer backup. Parece um manual de instruções impresso, em azul-marinho e amarelo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a friendly instruction leaflet for a seller who is not technical
+   IDEA the folded manual that comes in the product box: numbered steps beside the real screen
+   PICTURE three phones fanned on a yellow field (home, new sale, payments), then a phone beside every section
+   COLOUR brand navy #16246B ground for the cover, white pages, brand yellow #FFC72C fields, red #E63329 only for warnings
+   TYPE Figtree 800 titles + Figtree text
+   LAYOUT cover: title left over navy, phones on yellow at right; sections: steps left, phones right; phone stacks text, then screens */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1230);--ink:light-dark(#151a2e,#eef0f8);--soft:light-dark(#4b5168,#b6bbd2);--navy:#16246B;--yel:#FFC72C;--red:light-dark(#c8231a,#ff7a70);--panel:light-dark(#f4f5f9,#141c45);--line:light-dark(#dde1ea,#26306a);--link:light-dark(#16246B,#ffd65c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--link)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.capa{background:var(--navy);color:#fff;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.capa .txt{padding:clamp(32px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.marca{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}
+.marca img{width:48px;height:48px}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.capa p{margin:0;font-size:18px;color:#d9ddf0;max-width:34em}
+.capa .atalhos{display:flex;flex-wrap:wrap;gap:10px}
+.capa .atalhos a{color:#16246B;background:var(--yel);text-decoration:none;font-weight:800;padding:12px 18px;border-radius:12px;min-height:44px}
+.capa .atalhos a.sec{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffff66}
+.leque{background:var(--yel);display:flex;justify-content:center;align-items:flex-end;gap:0;padding:40px 16px 0;overflow:hidden;min-height:440px}
+.leque .tel{width:min(34%,230px);margin:0 -14px;box-shadow:0 18px 40px #16246b55}
+.leque .tel:nth-child(1){transform:rotate(-7deg) translateY(30px)}
+.leque .tel:nth-child(2){z-index:2;transform:translateY(0);width:min(38%,260px)}
+.leque .tel:nth-child(3){transform:rotate(7deg) translateY(30px)}
+.tel{border:7px solid #0b0f22;border-radius:26px;overflow:hidden;background:#0b0f22;aspect-ratio:480/1078}
+.tel img{width:100%;height:100%;object-fit:cover}
+nav.idx{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.idx .scroll{display:flex;gap:6px;padding:10px max(5vw,16px);max-width:1280px;margin:0 auto}
+nav.idx a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:8px 12px;border-radius:999px;background:var(--panel)}
+nav.idx a:hover,nav.idx a:focus-visible{background:var(--yel);color:#16246B;outline:none}
+.scroll{overflow-x:auto}
+section.sec{border-bottom:1px solid var(--line)}
+section.sec:nth-of-type(even){background:var(--panel)}
+.grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+h2{font-size:clamp(28px,3.2vw,38px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h3{font-size:19px;margin:22px 0 6px}
+.lead{color:var(--soft);margin:0 0 14px;max-width:36em}
+ol.passos{list-style:none;counter-reset:p;margin:0;padding:0;display:grid;gap:12px}
+ol.passos>li{counter-increment:p;position:relative;padding-left:48px;min-height:34px}
+ol.passos>li::before{content:counter(p);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center;font-size:16px}
+:root:not([data-theme=light]) ol.passos>li::before{background:light-dark(#16246B,#ffc72c);color:light-dark(#fff,#16246B)}
+ul.pontos{margin:0;padding-left:20px;display:grid;gap:6px}
+b,strong{font-weight:800}
+.bt{display:inline-block;white-space:nowrap;font-weight:800;font-size:.92em;padding:1px 9px;border-radius:8px;background:light-dark(#e8ebf7,#26306a);color:light-dark(#16246B,#fff)}
+.aviso{border-radius:14px;padding:14px 16px;background:light-dark(#fff4d6,#3a3012);margin-top:16px}
+.alerta{border-radius:14px;padding:14px 16px;background:light-dark(#fdeceb,#3d1715);margin-top:16px}
+.alerta b{color:var(--red)}
+.telas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;align-items:start}
+.telas.um{grid-template-columns:minmax(0,260px);justify-content:center}
+.telas.dois{grid-template-columns:repeat(2,minmax(0,230px));justify-content:center}
+figure{margin:0}
+figcaption{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.4}
+.cond{width:100%;border-collapse:collapse;margin-top:10px;font-size:16px}
+.cond td{padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}
+.cond td:first-child{font-weight:800;width:38%}
+.passos-inst{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:8px}
+.passos-inst div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px}
+.passos-inst .n{font-weight:800;font-size:28px;color:var(--navy)}
+:root:not([data-theme=light]) .passos-inst .n{color:light-dark(#16246B,#ffc72c)}
+footer{background:var(--navy);color:#d9ddf0;font-size:15px}
+footer .wrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:900px){.capa{grid-template-columns:minmax(0,1fr)}.leque{min-height:0;padding-top:28px}.grade{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.leque .tel{width:36%;border-width:5px;border-radius:18px}.telas{grid-template-columns:repeat(2,minmax(0,1fr))}.telas.um{grid-template-columns:minmax(0,220px)}.cond td:first-child{width:42%}}
+@media(prefers-reduced-motion:no-preference){.leque .tel{transition:transform .5s cubic-bezier(.2,.8,.2,1)}.leque:hover .tel:nth-child(1){transform:rotate(-10deg) translate(-10px,24px)}.leque:hover .tel:nth-child(3){transform:rotate(10deg) translate(10px,24px)}}
+</style>
+</head>
+<body>
+
+<header class="capa">
+  <div class="txt">
+    <div class="marca"><img src="img/simbolo.svg" alt="" width="48" height="48"> Capital Cestas</div>
+    <h1>Como usar o app Capital Cestas</h1>
+    <p>Vendas, parcelas, cobranças pelo WhatsApp e estoque das cestas, tudo no celular e sem precisar de internet. Este guia mostra cada tela, passo a passo.</p>
+    <div class="atalhos">
+      <a href="#instalar">Começar pela instalação</a>
+      <a class="sec" href="#venda">Registrar uma venda</a>
+    </div>
+  </div>
+  <div class="leque" aria-hidden="true">
+    <div class="tel"><img src="img/venda-avista-pix.webp" alt="" width="480" height="1078"></div>
+    <div class="tel"><img src="img/dashboard.webp" alt="" width="480" height="1078"></div>
+    <div class="tel"><img src="img/financeiro-aba-atrasadas.webp" alt="" width="480" height="1078"></div>
+  </div>
+</header>
+
+<nav class="idx" aria-label="Partes do guia"><div class="scroll">
+  <a href="#instalar">Instalar</a><a href="#inicio">Primeiro uso</a><a href="#clientes">Clientes</a><a href="#venda">Venda</a><a href="#receber">Receber</a><a href="#cobrar">Cobrar</a><a href="#financeiro">Financeiro</a><a href="#estoque">Estoque e compras</a><a href="#relatorios">Relatórios</a><a href="#backup">Backup</a>
+</div></nav>
+
+<main>
+<section class="sec band" id="instalar"><div class="wrap">
+  <h2>Instalar no celular</h2>
+  <p class="lead">O app não está na Play Store: ele chega como um arquivo <b>.apk</b> pelo WhatsApp ou e-mail. Por isso o Android faz algumas perguntas na primeira vez.</p>
+  <div class="passos-inst">
+    <div><div class="n">1</div><b>Abra o arquivo</b><br>Toque no arquivo <b>.apk</b> que você recebeu.</div>
+    <div><div class="n">2</div><b>Permita a instalação</b><br>Se o celular perguntar, toque em <span class="bt">Configurações</span>, ative <b>Permitir desta fonte</b> e volte.</div>
+    <div><div class="n">3</div><b>Aviso do Play Protect</b><br>Se aparecer, toque em <b>Mais detalhes</b> e depois em <b>Instalar mesmo assim</b>. O texto pode variar um pouco conforme o celular.</div>
+    <div><div class="n">4</div><b>Permita as notificações</b><br>Ao abrir o app, toque em <span class="bt">Permitir</span>. É assim que ele avisa dos vencimentos.</div>
+  </div>
+</div></section>
+
+<section class="sec band" id="inicio"><div class="wrap grade">
+  <div>
+    <h2>Primeiro uso: seus dados</h2>
+    <p class="lead">Na tela inicial, toque no aviso amarelo <b>Antes de começar</b>, ou em <b>Configurações</b> no Acesso rápido.</p>
+    <ol class="passos">
+      <li><b>Seu nome</b>: aparece na saudação.</li>
+      <li><b>Preço padrão da cesta</b>: já vem preenchido em toda venda. Dá para mudar numa venda específica.</li>
+      <li><b>Chave Pix</b>: vai junto na mensagem de cobrança, para o cliente pagar mais rápido.</li>
+      <li>Toque em <span class="bt">Salvar</span>.</li>
+    </ol>
+    <h3>A tela inicial</h3>
+    <p>Mostra o faturamento do mês, quanto você recebeu, quanto falta receber, o que está atrasado e quantas cestas há no estoque. Os avisos vermelhos e amarelos levam direto ao que precisa de atenção.</p>
+  </div>
+  <div class="telas dois">
+    <figure><div class="tel"><img src="img/dashboard.webp" alt="Tela inicial com faturamento do mês, recebido, a receber, em atraso e estoque" width="480" height="1078" loading="lazy"></div><figcaption>Tela inicial</figcaption></figure>
+    <figure><div class="tel"><img src="img/configuracoes.webp" alt="Configurações com nome, preço da cesta e chave Pix" width="480" height="1078" loading="lazy"></div><figcaption>Configurações</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec band" id="clientes"><div class="wrap grade">
+  <div>
+    <h2>Cadastrar clientes</h2>
+    <ol class="passos">
+      <li>Abra <b>Clientes</b> e toque em <span class="bt">Novo cliente</span>.</li>
+      <li>Só o nome é obrigatório. Informe o <b>telefone com DDD</b>: o app formata sozinho, como (61) 98888-7777.</li>
+      <li>Toque em <span class="bt">Salvar</span>. O app abre a ficha do cliente, já com o botão <span class="bt">Nova venda para este cliente</span>.</li>
+    </ol>
+    <div class="aviso">Se aparecer <b>Telefone incompleto</b>, confira o número: sem ele correto não dá para cobrar pelo WhatsApp.</div>
+    <h3>Encontrar alguém</h3>
+    <p>A busca acha o nome mesmo sem acento (“joao” encontra “João”). Os filtros <b>Devendo</b> e <b>Atrasados</b> mostram quem tem conta em aberto.</p>
+  </div>
+  <div class="telas">
+    <figure><div class="tel"><img src="img/clientes.webp" alt="Lista de clientes com filtros e situação de cada um" width="480" height="1078" loading="lazy"></div><figcaption>Lista com filtros</figcaption></figure>
+    <figure><div class="tel"><img src="img/cliente-form.webp" alt="Formulário de novo cliente" width="480" height="1078" loading="lazy"></div><figcaption>Novo cliente</figcaption></figure>
+    <figure><div class="tel"><img src="img/cliente-ficha.webp" alt="Ficha do cliente com botões de venda e WhatsApp" width="480" height="1078" loading="lazy"></div><figcaption>Ficha do cliente</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec band" id="venda"><div class="wrap grade">
+  <div>
+    <h2>Registrar uma venda</h2>
+    <ol class="passos">
+      <li>Na tela inicial, toque em <span class="bt">Registrar nova venda</span>.</li>
+      <li>Escolha o cliente: digite parte do nome e toque nele. Cliente novo? <span class="bt">Cadastrar novo cliente</span>.</li>
+      <li>Confira quantidade, valor e data da entrega.</li>
+      <li>Escolha a condição de pagamento (veja abaixo) e confira a <b>Previsão de recebimentos</b>.</li>
+      <li>Toque em <span class="bt">Registrar venda</span>.</li>
+    </ol>
+    <table class="cond">
+      <tr><td>À vista</td><td>O app pergunta <b>“O cliente já pagou?”</b>. Escolha Pix, dinheiro, cartão… e a venda já fica paga. Se vai pagar depois, escolha <b>Ainda não</b>.</td></tr>
+      <tr><td>Parcelado 30/60 dias</td><td>Duas parcelas: 30 e 60 dias depois da entrega.</td></tr>
+      <tr><td>Entrada + saldo em 30 dias</td><td>Informe a entrada e diga se ela já foi paga. O resto vence em 30 dias.</td></tr>
+      <tr><td>Cartão até 3x (maquininha)</td><td>Já fica paga: quem parcela para o cliente é a maquininha.</td></tr>
+    </table>
+    <div class="aviso">Saiu sem querer de uma tela preenchida? O app pergunta <b>“Descartar o que foi preenchido?”</b>. Toque em <span class="bt">Continuar preenchendo</span> para não perder nada.</div>
+  </div>
+  <div class="telas">
+    <figure><div class="tel"><img src="img/venda-topo.webp" alt="Nova venda com cliente, quantidade, valor, data e condições" width="480" height="1078" loading="lazy"></div><figcaption>Dados da venda</figcaption></figure>
+    <figure><div class="tel"><img src="img/venda-avista-pix.webp" alt="Venda à vista marcada como paga no Pix" width="480" height="1078" loading="lazy"></div><figcaption>À vista, já pago no Pix</figcaption></figure>
+    <figure><div class="tel"><img src="img/descartar.webp" alt="Pergunta antes de descartar o que foi preenchido" width="480" height="1078" loading="lazy"></div><figcaption>Proteção ao sair</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec band" id="receber"><div class="wrap grade">
+  <div>
+    <h2>Receber um pagamento</h2>
+    <p class="lead">Funciona igual no Financeiro, na ficha do cliente e na venda.</p>
+    <ol class="passos">
+      <li>Na parcela, toque em <span class="bt">Receber</span>.</li>
+      <li>A data já vem como hoje. Se o cliente pagou em outro dia, mude a data.</li>
+      <li>Toque em como ele pagou: <b>Pix</b>, <b>Dinheiro</b>, <b>Cartão</b> ou <b>Outro</b>.</li>
+      <li>Na confirmação, toque em <span class="bt">Enviar recibo</span> para mandar o comprovante pelo WhatsApp, ou em <span class="bt">Desfazer</span> se tocou errado.</li>
+    </ol>
+    <div class="aviso">Data de mais de um mês atrás? O app pede para confirmar, para evitar erro de digitação no ano.</div>
+  </div>
+  <div class="telas">
+    <figure><div class="tel"><img src="img/venda-detalhe.webp" alt="Venda parcelada com botões Receber e Cobrar" width="480" height="1078" loading="lazy"></div><figcaption>Parcelas da venda</figcaption></figure>
+    <figure><div class="tel"><img src="img/receber.webp" alt="Escolha da data e da forma de pagamento" width="480" height="1078" loading="lazy"></div><figcaption>Data e forma</figcaption></figure>
+    <figure><div class="tel"><img src="img/pagamento-registrado.webp" alt="Confirmação com opções Desfazer, Enviar recibo e OK" width="480" height="1078" loading="lazy"></div><figcaption>Recibo ou desfazer</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec band" id="cobrar"><div class="wrap grade">
+  <div>
+    <h2>Cobrar pelo WhatsApp</h2>
+    <ul class="pontos">
+      <li><b>Uma parcela</b>: toque em <span class="bt">Cobrar</span> nela.</li>
+      <li><b>Várias atrasadas do mesmo cliente</b>: em Financeiro → Atrasadas, toque em <span class="bt">Cobrar tudo numa mensagem</span>. Na ficha do cliente, o botão é <span class="bt">Cobrar atrasadas no WhatsApp</span>.</li>
+    </ul>
+    <p>O WhatsApp abre com a mensagem pronta: valores, vencimentos e a sua chave Pix. É só conferir e enviar.</p>
+    <h3>Avisos às 9h</h3>
+    <p>Todo dia, às 9 horas, o celular avisa das parcelas que vencem e das atrasadas. Tocar no aviso abre o Financeiro na aba certa. O Android pode atrasar o aviso em até uma hora para poupar bateria.</p>
+  </div>
+  <div class="telas um">
+    <figure><div class="tel"><img src="img/financeiro-aba-atrasadas.webp" alt="Parcela atrasada com dias de atraso e botão Cobrar" width="480" height="1078" loading="lazy"></div><figcaption>Atrasada há 39 dias, pronta para cobrar</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec band" id="financeiro"><div class="wrap grade">
+  <div>
+    <h2>Financeiro: quem pagou e quem deve</h2>
+    <table class="cond">
+      <tr><td>Hoje</td><td>Parcelas que vencem hoje.</td></tr>
+      <tr><td>Atrasadas</td><td>Agrupadas por cliente, com quantos dias de atraso.</td></tr>
+      <tr><td>A vencer</td><td>As próximas parcelas.</td></tr>
+      <tr><td>Pagas</td><td>O que entrou no mês, com o total. Use as setas para ver outros meses. <b>Desfazer pagamento</b> fica embaixo de cada item e pede confirmação.</td></tr>
+    </table>
+  </div>
+  <div class="telas dois">
+    <figure><div class="tel"><img src="img/financeiro-aba-pagas.webp" alt="Pagamentos do mês com total e opção de desfazer" width="480" height="1078" loading="lazy"></div><figcaption>Pagas no mês</figcaption></figure>
+    <figure><div class="tel"><img src="img/venda-apos.webp" alt="Venda com a primeira parcela paga e a segunda em aberto" width="480" height="1078" loading="lazy"></div><figcaption>Parcela paga na venda</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec band" id="estoque"><div class="wrap grade">
+  <div>
+    <h2>Estoque e compras</h2>
+    <h3>Cestas prontas</h3>
+    <p>Cada venda tira as cestas do estoque sozinha. Quando montar ou receber cestas, lance uma <b>Entrada</b> com a quantidade. Use <b>Ajuste</b> para acertar a contagem.</p>
+    <h3>Compras</h3>
+    <ol class="passos">
+      <li>Abra <b>Compras</b> e toque em <span class="bt">Registrar compra</span>.</li>
+      <li>Informe a data, o fornecedor e como pagou.</li>
+      <li>Para cada produto: escolha ou digite o nome, a quantidade e o valor, e toque em <span class="bt">Adicionar item</span>.</li>
+      <li>Toque em <span class="bt">Salvar compra</span>. O total entra nas despesas do mês e os produtos entram no estoque.</li>
+    </ol>
+    <p><b>Anotações</b> guarda lembretes livres, como “comprar óleo”.</p>
+  </div>
+  <div class="telas">
+    <figure><div class="tel"><img src="img/estoque.webp" alt="Estoque de cestas com lançamento de entrada, saída e ajuste" width="480" height="1078" loading="lazy"></div><figcaption>Cestas em estoque</figcaption></figure>
+    <figure><div class="tel"><img src="img/compra.webp" alt="Nova compra com itens e total" width="480" height="1078" loading="lazy"></div><figcaption>Nova compra</figcaption></figure>
+    <figure><div class="tel"><img src="img/compras-lista.webp" alt="Lista de compras do mês com total" width="480" height="1078" loading="lazy"></div><figcaption>Compras do mês</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec band" id="relatorios"><div class="wrap grade">
+  <div>
+    <h2>Relatórios do mês</h2>
+    <ul class="pontos">
+      <li>Vendas, cestas vendidas, faturamento e ticket médio.</li>
+      <li>Quanto foi recebido e quanto foi gasto em compras.</li>
+      <li><b>Resultado de caixa</b>: o que entrou menos o que saiu.</li>
+      <li>Quanto falta receber, quanto está atrasado e quantos clientes estão em atraso.</li>
+      <li>Os últimos seis meses lado a lado.</li>
+    </ul>
+    <p>Use as setas no topo para ver outros meses.</p>
+  </div>
+  <div class="telas um">
+    <figure><div class="tel"><img src="img/relatorios.webp" alt="Relatório do mês com faturamento, recebido, compras e resultado" width="480" height="1078" loading="lazy"></div><figcaption>Resumo do mês</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec band" id="backup"><div class="wrap grade">
+  <div>
+    <h2>Backup: não perca seus dados</h2>
+    <div class="alerta"><b>Importante:</b> os dados ficam só neste celular. Se ele quebrar, sumir ou o app for apagado, tudo só volta com um backup.</div>
+    <h3>Fazer backup (toda semana)</h3>
+    <ol class="passos">
+      <li>Em <b>Configurações</b>, toque em <span class="bt">Fazer backup agora</span>.</li>
+      <li>Escolha onde guardar: <b>Google Drive</b> é o melhor. Também dá para mandar para você mesmo no WhatsApp ou por e-mail.</li>
+      <li>Ao voltar, o app pergunta se você salvou. Toque em <span class="bt">Sim, salvei</span> só se salvou de verdade.</li>
+    </ol>
+    <p>Passou uma semana sem backup? A tela inicial avisa.</p>
+    <h3>Restaurar (celular novo, por exemplo)</h3>
+    <ol class="passos">
+      <li>Instale o app e abra <b>Configurações</b>.</li>
+      <li>Toque em <span class="bt">Restaurar backup</span> e escolha o arquivo.</li>
+    </ol>
+    <div class="aviso">Restaurar troca todos os dados atuais pelos do arquivo. Antes, o app guarda uma cópia do que havia. Escolheu o arquivo errado? Toque em <b>Voltar aos dados de antes da restauração</b>.</div>
+  </div>
+  <div class="telas dois">
+    <figure><div class="tel"><img src="img/backup-compartilhar.webp" alt="Menu do Android para escolher onde salvar o backup" width="480" height="1078" loading="lazy"></div><figcaption>Escolha o Drive</figcaption></figure>
+    <figure><div class="tel"><img src="img/backup-salvo.webp" alt="Pergunta se o backup foi salvo" width="480" height="1078" loading="lazy"></div><figcaption>Confirme que salvou</figcaption></figure>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <div class="marca"><img src="img/simbolo.svg" alt="" width="36" height="36" style="width:36px;height:36px"> Capital Cestas</div>
+  <span>As telas deste guia usam clientes e valores de exemplo.</span>
+</div></footer>
+
+</body>
+</html>

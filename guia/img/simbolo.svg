@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Capital Cestas DF: símbolo (ícone do app). Cores: azul #16246B, amarelo #FFC72C, vermelho #E63329 -->
+  <rect width="512" height="512" rx="112" fill="#16246B"/>
+  <path d="M150 226 A106 106 0 0 1 362 226" fill="none" stroke="#FFC72C" stroke-width="26" stroke-linecap="round"/>
+  <rect x="166" y="164" width="60" height="76" rx="8" fill="#E63329" transform="rotate(-8 196 202)"/>
+  <rect x="228" y="146" width="66" height="92" rx="16" fill="#FFFFFF"/>
+  <rect x="308" y="166" width="42" height="72" rx="10" fill="#F7931E"/>
+  <rect x="319" y="148" width="20" height="22" rx="4" fill="#F7931E"/>
+  <rect x="108" y="224" width="296" height="40" rx="20" fill="#FFC72C"/>
+  <path d="M128 276 L384 276 L360 376 Q356 392 340 392 L172 392 Q156 392 152 376 Z" fill="#FFC72C"/>
+  <rect x="196" y="298" width="16" height="70" rx="8" fill="#16246B"/>
+  <rect x="248" y="298" width="16" height="70" rx="8" fill="#16246B"/>
+  <rect x="300" y="298" width="16" height="70" rx="8" fill="#16246B"/>
+  <path d="M112 410 L400 410 L384 434 L400 458 L112 458 L128 434 Z" fill="#E63329"/>
+  <text x="256" y="448" text-anchor="middle" font-family="Arial Black, Arial, Helvetica" font-weight="900" font-size="36" fill="#FFFFFF" letter-spacing="4">DF</text>
+</svg>
